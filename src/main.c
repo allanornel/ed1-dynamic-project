@@ -29,6 +29,9 @@ int main(void) {
         printf("1. Inserir contato\n");
         printf("2. Remover contato\n");
         printf("3. Listar todos os contatos\n");
+        printf("4. Buscar contatos por nome completo - TODO \n");
+        printf("5. Exibir o tamanho atual da lista - TODO \n");
+        printf("6. Verificar se a lista esta vazia - TODO \n");
         printf("0. Sair\n");
         opcao = lerInteiro("Escolha uma opcao: ");
 
