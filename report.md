@@ -52,7 +52,7 @@ Os testes foram automatizados no script `testes.ps1` (executado com `powershell 
 - A IA foi utilizada como assistente de desenvolvimento para:
   - Analisar a estrutura existente do projeto (`contato.h/.c`, `lista.h/.c`, `main.c`).
   - Implementar as funções `buscarContatosPorNome` e integrar ao menu em `main.c`.
-
+  - Principalmente para os casos_de_teste.md que se tratavam de testes verbosos e repetitivos em alguns casos.
 ## 5. Lições Aprendidas
 
 - **Consistência na leitura de entrada em C**: Misturar `scanf` (para opções numéricas) com `fgets` (para strings com espaços, como nome completo) exige cuidado com o `\n` residual no buffer; o uso de `limparBuffer()` após `scanf` e `fgets` com remoção de `\n` evita leituras vazias.
