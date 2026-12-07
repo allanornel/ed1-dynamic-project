@@ -39,7 +39,7 @@ int main(void) {
 
     int opcao;
     do {
-        printf("\n===== MENU (CHECKPOINT) =====\n");
+        printf("\n===== MENU =====\n");
         printf("1. Inserir contato\n");
         printf("2. Remover contato\n");
         printf("3. Listar todos os contatos\n");
