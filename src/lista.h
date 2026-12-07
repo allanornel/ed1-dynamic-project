@@ -40,6 +40,23 @@ int removerContatoPorPosicao(Lista *lista, int posicao);
 void listarContatos(const Lista *lista);
 
 /**
+ * Busca e exibe todos os contatos cujo nome completo seja exatamente igual
+ * ao informado (sem diferenciar maiúsculas/minúsculas).
+ */
+void buscarContatosPorNome(const Lista *lista, const char *nome);
+
+/**
+ * Retorna o tamanho atual da lista.
+ */
+int tamanhoLista(const Lista *lista);
+
+/**
+ * Verifica se a lista está vazia.
+ * Retorna 1 se estiver vazia, ou 0 caso contrário.
+ */
+int listaVazia(const Lista *lista);
+
+/**
  * Libera toda a memória alocada pelos nodos da lista.
  */
 void liberarLista(Lista *lista);

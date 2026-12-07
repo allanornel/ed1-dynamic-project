@@ -117,6 +117,54 @@ void listarContatos(const Lista *lista) {
     }
 }
 
+void buscarContatosPorNome(const Lista *lista, const char *nome) {
+    if (listaVazia(lista)) {
+        printf("A lista de contatos esta vazia.\n");
+        return;
+    }
+
+    if (nome == NULL) {
+        return;
+    }
+
+    Nodo *atual = lista->primeiro;
+    int pos = 1;
+    int encontrados = 0;
+
+    while (atual != NULL) {
+        int cmp = compararNomes(atual->dados.nome, nome);
+        if (cmp == 0) {
+            if (encontrados == 0) {
+                printf("\n===== CONTATOS ENCONTRADOS =====\n");
+            }
+            printf("\n[%d]\n", pos);
+            exibirContato(&atual->dados);
+            encontrados++;
+        } else if (cmp > 0) {
+            break;
+        }
+        atual = atual->prox;
+        pos++;
+    }
+
+    if (encontrados == 0) {
+        printf("Nenhum contato encontrado com o nome \"%s\".\n", nome);
+    } else {
+        printf("\nTotal encontrado: %d\n", encontrados);
+    }
+}
+
+int tamanhoLista(const Lista *lista) {
+    if (lista == NULL) {
+        return 0;
+    }
+    return lista->tamanho;
+}
+
+int listaVazia(const Lista *lista) {
+    return (lista == NULL || lista->tamanho == 0);
+}
+
 void liberarLista(Lista *lista) {
     if (lista == NULL) {
         return;
