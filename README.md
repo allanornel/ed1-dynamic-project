@@ -4,7 +4,7 @@
 On Windows, you can run the project by executing the following command in the terminal:
 
 ```
-gcc main.c lista.c contato.c -o checkpoint.exe
+gcc main.c lista.c contato.c -o main.exe
 ```
 
 Then, run the executable:
