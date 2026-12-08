@@ -31,9 +31,6 @@ As funcionalidades pendentes do menu (opções 4, 5 e 6) foram implementadas nos
 - **Encapsulamento das operações de consulta**: Criar `tamanhoLista` e `listaVazia` na camada de lista (`lista.h`/`lista.c`) mantém a separação de responsabilidades entre a estrutura de dados e a interface de menu (`main.c`).
 
 ## 3. Testes Informais
-
-Os testes foram automatizados no script `testes.ps1` (executado com `powershell -ExecutionPolicy Bypass -File .\testes.ps1`), cobrindo:
-
 - **Casos limite (lista vazia)**:
   - Opção 5 (tamanho = `0`), opção 6 (`A lista esta vazia.`), opção 4 (busca em lista vazia) e opção 2 (remoção em lista vazia).
 - **Casos normais e nomes repetidos**:
@@ -53,6 +50,7 @@ Os testes foram automatizados no script `testes.ps1` (executado com `powershell 
   - Analisar a estrutura existente do projeto (`contato.h/.c`, `lista.h/.c`, `main.c`).
   - Implementar as funções `buscarContatosPorNome` e integrar ao menu em `main.c`.
   - Principalmente para os casos_de_teste.md que se tratavam de testes verbosos e repetitivos em alguns casos.
+
 ## 5. Lições Aprendidas
 
 - **Consistência na leitura de entrada em C**: Misturar `scanf` (para opções numéricas) com `fgets` (para strings com espaços, como nome completo) exige cuidado com o `\n` residual no buffer; o uso de `limparBuffer()` após `scanf` e `fgets` com remoção de `\n` evita leituras vazias.
